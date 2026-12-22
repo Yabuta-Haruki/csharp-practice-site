@@ -1,0 +1,10 @@
+{
+  "description": "A Japanese C programming quiz site that helps learners practice coding concepts, test their knowledge, and build confidence through interactive questions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
