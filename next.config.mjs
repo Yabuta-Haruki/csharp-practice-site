@@ -1,8 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // turbopack: {
-  //   root: process.cwd(),
-  // },
+  output: 'export',
+  images: { unoptimized: true },
+  basePath: '/csharp-practice-site',
 }
 
 export default nextConfig
