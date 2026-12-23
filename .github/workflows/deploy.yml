@@ -20,12 +20,10 @@ jobs:
           cache-dependency-path: '**/package-lock.json'
 
       - name: Install Dependencies
-        working-directory: code_new
-        run: npm ci
+        run: cd code_new && npm ci
 
       - name: Build
-        working-directory: code_new
-        run: npm run build
+        run: cd code_new && npm run build
 
       - name: Upload Artifacts
         uses: actions/upload-pages-artifact@v3
