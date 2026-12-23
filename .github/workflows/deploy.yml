@@ -15,9 +15,9 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: '22'
           cache: 'npm'
-          cache-dependency-path: code_new/package-lock.json
+          cache-dependency-path: '**/package-lock.json'
 
       - name: Install Dependencies
         working-directory: code_new
@@ -30,7 +30,7 @@ jobs:
       - name: Upload Artifacts
         uses: actions/upload-pages-artifact@v3
         with:
-          path: 'code_new/.next'
+          path: 'code_new/out'
 
   deploy:
     needs: build
