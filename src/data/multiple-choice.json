@@ -1,0 +1,422 @@
+[
+  {
+    "id": "readonly-field",
+    "modeId": "quiz",
+    "chapter": "02 メンバー・アクセス・修飾子",
+    "index": 0,
+    "total": 0,
+    "topic": "修飾子と型",
+    "question": "readonly の説明として正しいのは？",
+    "prompt": "正しいものを1つ選択してください。",
+    "tip": "定数との違い",
+    "hint": "readonly フィールドと const 定数では、値を決めるタイミングが異なります。",
+    "options": [
+      { "id": "A", "text": "値は、宣言時またはコンストラクター内で代入できる。" },
+      { "id": "B", "text": "変数の型は、実行時まで決まらない。" },
+      { "id": "C", "text": "同じクラスからでもフィールドの値を読み取れない。" },
+      { "id": "D", "text": "値は、コンパイル時に確定した定数でなければならない。" }
+    ],
+    "correctOptionId": "A",
+    "feedback": "readonly フィールドには宣言時かコンストラクター内で代入できます。"
+  },
+  {
+    "id": "applied-dotnet-runtime",
+    "modeId": "quiz",
+    "chapter": "第1章 C#の概要・環境構築",
+    "index": 0,
+    "total": 0,
+    "topic": "C# と .NET",
+    "question": "C#で書いたプログラムが実行されるまでの流れは？",
+    "prompt": "コンパイルと実行環境の役割を踏まえて選びましょう。",
+    "tip": "言語と実行基盤を区別",
+    "hint": "C#コンパイラーが生成する中間言語と、実行時の役割を考えます。",
+    "options": [
+      { "id": "A", "text": "C#のソースコードは変換されず、OSがそのまま実行する。" },
+      { "id": "B", "text": "C#のソースコードから中間言語が生成され、.NETの実行環境で動く。" },
+      { "id": "C", "text": ".NETのライブラリが実行時にC#ソースコードへ変換する。" },
+      { "id": "D", "text": "名前空間ごとに別のOSプロセスが起動する。" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "C#はコンパイルされて中間言語などを含むアセンブリになり、.NETランタイム上で実行されます。"
+  },
+  {
+    "id": "applied-value-copy",
+    "modeId": "quiz",
+    "chapter": "2.1〜2.4 基礎・データ型",
+    "index": 0,
+    "total": 0,
+    "topic": "値型と変数",
+    "question": "次のコードを実行した後の first と second の値は？",
+    "prompt": "int first = 5; int second = first; second = 9;",
+    "tip": "値型の代入",
+    "hint": "int は値型なので、代入時に値がコピーされます。",
+    "options": [
+      { "id": "A", "text": "first は 9、second は 9" },
+      { "id": "B", "text": "first は 5、second は 9" },
+      { "id": "C", "text": "first は 9、second は 5" },
+      { "id": "D", "text": "first と second の両方が null" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "int の代入では値がコピーされます。second を変更しても first は変わりません。"
+  },
+  {
+    "id": "applied-array-bound",
+    "modeId": "quiz",
+    "chapter": "2.5・第3章 配列・演算子",
+    "index": 0,
+    "total": 0,
+    "topic": "配列と添字",
+    "question": "配列の全要素を範囲外アクセスなしで処理する条件は？",
+    "prompt": "int[] values = { 2, 4, 6 }; を先頭から順に処理します。",
+    "tip": "添字の有効範囲",
+    "hint": "最後の有効な添字は Length より1小さい値です。",
+    "options": [
+      { "id": "A", "text": "for (int i = 0; i <= values.Length; i++)" },
+      { "id": "B", "text": "for (int i = 1; i < values.Length; i++)" },
+      { "id": "C", "text": "for (int i = 0; i < values.Length; i++)" },
+      { "id": "D", "text": "for (int i = 0; i < values.Length - 1; i++)" }
+    ],
+    "correctOptionId": "C",
+    "feedback": "配列の添字は0から始まるので、i < values.Length とすれば0から最後の要素まで処理できます。"
+  },
+  {
+    "id": "applied-branch-score",
+    "modeId": "quiz",
+    "chapter": "4.1 条件分岐",
+    "index": 0,
+    "total": 0,
+    "topic": "if / else if",
+    "question": "score が 72 のとき、表示される評価は？",
+    "prompt": "if (score >= 80) grade = \"A\"; else if (score >= 60) grade = \"B\"; else grade = \"C\";",
+    "tip": "上から順に条件を評価",
+    "hint": "最初の条件はfalseですが、次の条件を満たします。",
+    "options": [
+      { "id": "A", "text": "A" },
+      { "id": "B", "text": "B" },
+      { "id": "C", "text": "C" },
+      { "id": "D", "text": "条件に一致せず、grade は未設定のまま" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "72 >= 80 はfalseですが、72 >= 60 はtrueなので grade に B が設定されます。"
+  },
+  {
+    "id": "applied-loop-sum",
+    "modeId": "quiz",
+    "chapter": "4.2〜4.4 繰り返し処理",
+    "index": 0,
+    "total": 0,
+    "topic": "反復と条件",
+    "question": "配列の偶数だけを合計した結果は？",
+    "prompt": "int[] values = { 1, 2, 3, 4 }; foreach (var n in values) if (n % 2 == 0) sum += n; とします。sum は最初 0 です。",
+    "tip": "条件に合う要素だけ加算",
+    "hint": "2と4だけが偶数です。",
+    "options": [
+      { "id": "A", "text": "4" },
+      { "id": "B", "text": "6" },
+      { "id": "C", "text": "10" },
+      { "id": "D", "text": "0" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "2 % 2 と 4 % 2 は0なので、sum は 2 + 4 = 6 になります。"
+  },
+  {
+    "id": "applied-continue-review",
+    "modeId": "quiz",
+    "chapter": "第1章〜第4章 基本文法の復習",
+    "index": 0,
+    "total": 0,
+    "topic": "ループ制御",
+    "question": "奇数を飛ばして偶数だけ処理するには？",
+    "prompt": "foreach (var n in numbers) { /* ここで判定 */ Console.WriteLine(n); } の空欄に入れる処理を選びます。",
+    "tip": "現在の反復だけを飛ばす",
+    "hint": "ループ全体を終了せず、次の要素へ進む文を使います。",
+    "options": [
+      { "id": "A", "text": "if (n % 2 != 0) break;" },
+      { "id": "B", "text": "if (n % 2 == 0) return;" },
+      { "id": "C", "text": "if (n % 2 != 0) continue;" },
+      { "id": "D", "text": "if (n % 2 != 0) throw new Exception();" }
+    ],
+    "correctOptionId": "C",
+    "feedback": "continue は現在の反復の残りを飛ばして次の要素へ進みます。break はループ自体を終了します。"
+  },
+  {
+    "id": "applied-string-immutable",
+    "modeId": "quiz",
+    "chapter": "5.1〜5.3 文字列・日時",
+    "index": 0,
+    "total": 0,
+    "topic": "string の不変性",
+    "question": "次のコードが表示する文字列は？",
+    "prompt": "string language = \"C#\"; language.Replace(\"C\", \"F\"); Console.WriteLine(language);",
+    "tip": "Replace の戻り値",
+    "hint": "Replace は元の string を変更せず、新しい string を返します。",
+    "options": [
+      { "id": "A", "text": "C#" },
+      { "id": "B", "text": "F#" },
+      { "id": "C", "text": "CF#" },
+      { "id": "D", "text": "コンパイルエラーになる" }
+    ],
+    "correctOptionId": "A",
+    "feedback": "Replace の戻り値を変数に代入していないため、language の値は C# のままです。"
+  },
+  {
+    "id": "applied-file-read",
+    "modeId": "quiz",
+    "chapter": "5.4〜5.5 ファイル・数学演算",
+    "index": 0,
+    "total": 0,
+    "topic": "ファイルの読み込み",
+    "question": "ファイルが存在するときだけ内容を読み込むコードは？",
+    "prompt": "path にファイルパスが入っています。",
+    "tip": "存在確認と読み込みを分ける",
+    "hint": "File.Exists と File.ReadAllText を使います。",
+    "options": [
+      { "id": "A", "text": "if (File.ReadAllText(path)) File.Exists(path);" },
+      { "id": "B", "text": "if (File.Exists(path)) { var text = File.ReadAllText(path); }" },
+      { "id": "C", "text": "File.Exists(path).ReadAllText();" },
+      { "id": "D", "text": "var text = File.ReadAllText(); if (path) { }" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "File.Exists(path) で存在を確認してから File.ReadAllText(path) を呼び出します。読み込み時のアクセスエラーなどは別途考慮が必要です。"
+  },
+  {
+    "id": "applied-unique-collection",
+    "modeId": "quiz",
+    "chapter": "第6章 コレクション",
+    "index": 0,
+    "total": 0,
+    "topic": "コレクションの選択",
+    "question": "入力値を重複なく保持したい場合に適したコレクションは？",
+    "prompt": "追加された値の順番や同じ値の複数保持は必要ありません。",
+    "tip": "重複を許すかどうか",
+    "hint": "集合を表すコレクションを選びます。",
+    "options": [
+      { "id": "A", "text": "List<string>" },
+      { "id": "B", "text": "Queue<string>" },
+      { "id": "C", "text": "Dictionary<int, string>" },
+      { "id": "D", "text": "HashSet<string>" }
+    ],
+    "correctOptionId": "D",
+    "feedback": "HashSet<T> は重複しない要素の集合を扱うコレクションです。"
+  },
+  {
+    "id": "applied-method-call",
+    "modeId": "quiz",
+    "chapter": "7.1〜7.3 クラス・メソッド",
+    "index": 0,
+    "total": 0,
+    "topic": "メソッド呼び出し",
+    "question": "Add(3, 4) の戻り値は？",
+    "prompt": "int Add(int x, int y) { return x + y; } と定義されています。",
+    "tip": "引数が仮引数に渡る",
+    "hint": "x と y の値を足して返すメソッドです。",
+    "options": [
+      { "id": "A", "text": "1" },
+      { "id": "B", "text": "7" },
+      { "id": "C", "text": "12" },
+      { "id": "D", "text": "戻り値はない" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "x に3、y に4が渡され、x + y の結果である7が返されます。"
+  },
+  {
+    "id": "applied-constructor",
+    "modeId": "quiz",
+    "chapter": "7.4〜7.6 コンストラクター",
+    "index": 0,
+    "total": 0,
+    "topic": "コンストラクター",
+    "question": "次のコンストラクターで new Book(\"C#\") を実行した結果は？",
+    "prompt": "class Book { public string Title; public Book(string title) { Title = title; } }",
+    "tip": "new 時に引数が渡される",
+    "hint": "コンストラクター内で引数 title がフィールド Title に代入されます。",
+    "options": [
+      { "id": "A", "text": "Title は null のままになる" },
+      { "id": "B", "text": "Book 型は生成できずコンパイルエラーになる" },
+      { "id": "C", "text": "Title に \"C#\" が設定されたインスタンスが生成される" },
+      { "id": "D", "text": "Title にクラス名 \"Book\" が設定される" }
+    ],
+    "correctOptionId": "C",
+    "feedback": "new に渡した \"C#\" が title 引数に入り、コンストラクターで Title に代入されます。"
+  },
+  {
+    "id": "applied-encapsulation",
+    "modeId": "quiz",
+    "chapter": "8.1〜8.2 カプセル化・継承",
+    "index": 0,
+    "total": 0,
+    "topic": "カプセル化",
+    "question": "残高が負にならないよう、外部からの変更を制御する設計は？",
+    "prompt": "Account の残高を不正な値にしないことが要件です。",
+    "tip": "状態の変更箇所を制限",
+    "hint": "フィールドを直接公開せず、検証を通して更新します。",
+    "options": [
+      { "id": "A", "text": "balance を public フィールドにして自由に代入させる" },
+      { "id": "B", "text": "balance を private にし、妥当性を確認するメソッドやプロパティ経由で更新する" },
+      { "id": "C", "text": "balance を static にして全口座で共有する" },
+      { "id": "D", "text": "Account を interface に変更して状態を公開する" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "状態をprivateに隠し、更新時に条件を検証することで不変条件を保ちやすくなります。"
+  },
+  {
+    "id": "applied-polymorphism",
+    "modeId": "quiz",
+    "chapter": "8.3 ポリモーフィズム",
+    "index": 0,
+    "total": 0,
+    "topic": "オーバーライド",
+    "question": "animal.Speak() が実行する実装は？",
+    "prompt": "Animal animal = new Dog(); とし、Dog は virtual な Speak を override しています。",
+    "tip": "実行時の実際の型",
+    "hint": "変数の宣言型とインスタンスの実際の型を区別します。",
+    "options": [
+      { "id": "A", "text": "常に Animal の Speak" },
+      { "id": "B", "text": "Dog の Speak" },
+      { "id": "C", "text": "Animal と Dog の Speak が同時に実行される" },
+      { "id": "D", "text": "Speak は呼び出せず実行時エラーになる" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "virtual メンバーの呼び出し先は実行時の実際の型に基づくため、Dog の override が実行されます。"
+  },
+  {
+    "id": "applied-tryparse",
+    "modeId": "quiz",
+    "chapter": "9.1〜9.3 名前空間・例外処理",
+    "index": 0,
+    "total": 0,
+    "topic": "入力値の変換",
+    "question": "ユーザー入力が整数でない場合も例外を使わずに判定する方法は？",
+    "prompt": "string input に入力された値を int に変換します。",
+    "tip": "失敗を戻り値で判定",
+    "hint": "変換可能かをboolで返すAPIを使います。",
+    "options": [
+      { "id": "A", "text": "int.Parse(input) の後で必ず成功したとみなす" },
+      { "id": "B", "text": "Convert.ToInt32(input) は不正な文字列でも0を返す" },
+      { "id": "C", "text": "int.TryParse(input, out var value) の戻り値を確認する" },
+      { "id": "D", "text": "input.GetType() を int に変換する" }
+    ],
+    "correctOptionId": "C",
+    "feedback": "int.TryParse は変換できたかをboolで返し、成功時には out 引数へ変換結果を設定します。"
+  },
+  {
+    "id": "applied-generic-constraint",
+    "modeId": "quiz",
+    "chapter": "9.4〜9.9 構造体・ジェネリック",
+    "index": 0,
+    "total": 0,
+    "topic": "ジェネリック制約",
+    "question": "T の値を CompareTo で比較するメソッドに必要な制約は？",
+    "prompt": "型に応じて大小を比較する汎用メソッドを作ります。",
+    "tip": "必要な操作を型制約で表す",
+    "hint": "T が自身の型と比較できる契約を持つことを指定します。",
+    "options": [
+      { "id": "A", "text": "where T : IDisposable" },
+      { "id": "B", "text": "where T : IComparable<T>" },
+      { "id": "C", "text": "where T : IEnumerable<T>" },
+      { "id": "D", "text": "where T : Attribute" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "IComparable<T> 制約により、T の値を同じ型の値と CompareTo で比較できます。"
+  },
+  {
+    "id": "applied-lambda-predicate",
+    "modeId": "quiz",
+    "chapter": "10.1 ラムダ式",
+    "index": 0,
+    "total": 0,
+    "topic": "ラムダ式とデリゲート",
+    "question": "isEven(4) の結果は？",
+    "prompt": "Func<int, bool> isEven = n => n % 2 == 0; と定義されています。",
+    "tip": "式の戻り値を追う",
+    "hint": "4を2で割った余りは0です。",
+    "options": [
+      { "id": "A", "text": "true" },
+      { "id": "B", "text": "false" },
+      { "id": "C", "text": "4" },
+      { "id": "D", "text": "コンパイルエラーになる" }
+    ],
+    "correctOptionId": "A",
+    "feedback": "4 % 2 は0なので、0 == 0 がtrueになります。"
+  },
+  {
+    "id": "applied-linq-pipeline",
+    "modeId": "quiz",
+    "chapter": "10.2 LINQ",
+    "index": 0,
+    "total": 0,
+    "topic": "Where と Select",
+    "question": "クエリの結果はどれですか？",
+    "prompt": "new[] { 1, 2, 3, 4 }.Where(n => n > 2).Select(n => n * 10).ToList()",
+    "tip": "Where の後に Select",
+    "hint": "3と4を残し、それぞれ10倍します。",
+    "options": [
+      { "id": "A", "text": "[1, 2, 3, 4]" },
+      { "id": "B", "text": "[30, 40]" },
+      { "id": "C", "text": "[20, 30, 40]" },
+      { "id": "D", "text": "[10, 20, 30, 40]" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "Where が3より大きい値を選び、Select が各値を10倍します。ToList が結果をリストにします。"
+  },
+  {
+    "id": "applied-async-await",
+    "modeId": "quiz",
+    "chapter": "第11章 非同期処理など",
+    "index": 0,
+    "total": 0,
+    "topic": "async / await",
+    "question": "非同期メソッドから int の結果を返す戻り値型は？",
+    "prompt": "メソッド内で await を使い、呼び出し元に数値を返します。",
+    "tip": "結果を返すTask型",
+    "hint": "同期メソッドの int に対応する非同期の戻り値型を考えます。",
+    "options": [
+      { "id": "A", "text": "void<int>" },
+      { "id": "B", "text": "Task<int>" },
+      { "id": "C", "text": "async<int>" },
+      { "id": "D", "text": "Thread<int>" }
+    ],
+    "correctOptionId": "B",
+    "feedback": "結果を返す非同期メソッドは通常 Task<int> を返し、呼び出し側は await して結果を受け取ります。"
+  },
+  {
+    "id": "applied-comprehensive-one",
+    "modeId": "quiz",
+    "chapter": "総合演習①",
+    "index": 0,
+    "total": 0,
+    "topic": "条件と集計",
+    "question": "配列の偶数だけを合計した結果は？",
+    "prompt": "int[] values = { 3, 4, 7, 8 }; の各値を調べ、偶数だけ sum に加算します。",
+    "tip": "条件に一致する値を集計",
+    "hint": "4と8を合計します。",
+    "options": [
+      { "id": "A", "text": "12" },
+      { "id": "B", "text": "22" },
+      { "id": "C", "text": "15" },
+      { "id": "D", "text": "0" }
+    ],
+    "correctOptionId": "A",
+    "feedback": "偶数は4と8なので、合計は12です。"
+  },
+  {
+    "id": "applied-comprehensive-two",
+    "modeId": "quiz",
+    "chapter": "総合演習②",
+    "index": 0,
+    "total": 0,
+    "topic": "LINQ の組み合わせ",
+    "question": "LINQ クエリの結果はどれですか？",
+    "prompt": "new[] { 3, 1, 2 }.Where(n => n > 1).OrderBy(n => n).Select(n => n * 10)",
+    "tip": "抽出・並べ替え・変換の順",
+    "hint": "1を除外し、昇順にしてから10倍します。",
+    "options": [
+      { "id": "A", "text": "[30, 10, 20]" },
+      { "id": "B", "text": "[30, 20]" },
+      { "id": "C", "text": "[20, 30]" },
+      { "id": "D", "text": "[10, 20, 30]" }
+    ],
+    "correctOptionId": "C",
+    "feedback": "Where で1を除き、OrderBy で2, 3の順に並べ、Select で20, 30に変換します。"
+  }
+]

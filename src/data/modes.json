@@ -1,0 +1,67 @@
+[
+  {
+    "id": "cards",
+    "n": "01",
+    "name": "カード",
+    "en": "FLASHCARDS",
+    "label": "ACTIVE RECALL",
+    "practiceLabel": "FLASHCARDS",
+    "title": "フラッシュカード",
+    "desc": "カードをめくって、C#の用語や型を復習する。",
+    "intro": "用語の意味を思い出してから、カードをめくって答え合わせ。",
+    "icon": "◇",
+    "study": "用語を思い出す"
+  },
+  {
+    "id": "quiz",
+    "n": "02",
+    "name": "四択",
+    "en": "MULTIPLE CHOICE",
+    "label": "MULTIPLE CHOICE",
+    "practiceLabel": "KNOWLEDGE CHECK",
+    "title": "C# 四択クイズ",
+    "desc": "章ごとの知識確認から、コードを使った応用問題まで四択で解く。",
+    "intro": "フラッシュカードで学んだ内容をもとに、基礎知識と実践的なC#コードの問題に挑戦しよう。",
+    "icon": "◈",
+    "study": "意味を選ぶ"
+  },
+  {
+    "id": "syntax",
+    "n": "03",
+    "name": "穴埋め",
+    "en": "FILL IN THE BLANK",
+    "label": "FILL IN THE BLANK",
+    "practiceLabel": "SYNTAX DRILL",
+    "title": "言語要素の穴埋め",
+    "desc": "基礎構文から応用コードまで、章ごとの穴埋め問題に挑戦する。",
+    "intro": "フラッシュカードと対応する基礎問題に続けて、章ごとの応用コードの穴埋めを解こう。",
+    "icon": "［ ］",
+    "study": "構文を補う"
+  },
+  {
+    "id": "coding",
+    "n": "04",
+    "name": "コーディング",
+    "en": "CODING",
+    "label": "CODING LAB",
+    "practiceLabel": "CODING LAB",
+    "title": "コーディング演習",
+    "desc": "章ごとの基礎と応用問題をC#で解く。",
+    "intro": "問題を読み、章に応じた基礎と応用のC#コードを書いて解きましょう。",
+    "icon": ">_",
+    "study": "コードを書く"
+  },
+  {
+    "id": "glossary",
+    "n": "05",
+    "name": "用語集",
+    "en": "GLOSSARY",
+    "label": "GLOSSARY",
+    "practiceLabel": "GLOSSARY",
+    "title": "C# 用語集",
+    "desc": "C# と .NET の基本用語を検索して確認する。",
+    "intro": "用語を検索し、意味や使い方を確認しましょう。",
+    "icon": "Aa",
+    "study": "用語を調べる"
+  }
+]

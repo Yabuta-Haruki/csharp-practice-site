@@ -1,0 +1,371 @@
+[
+  {
+    "id": "dotnet",
+    "term": ".NET",
+    "japanese": ".NET",
+    "category": "実行環境",
+    "definition": "アプリを実行するランタイム、標準ライブラリ、開発ツールなどを含むプラットフォームです。",
+    "details": "C#は.NET上で動くプログラムを記述する言語の一つです。.NETは実行基盤と共通のAPIを提供します。",
+    "example": "C# source → .NET build → .NET runtime"
+  },
+  {
+    "id": "dotnet-sdk",
+    "term": ".NET SDK",
+    "japanese": ".NET SDK",
+    "category": "実行環境",
+    "definition": ".NETアプリの作成・ビルド・公開に使う開発ツール一式です。",
+    "details": "SDKにはdotnetコマンドやコンパイラーなどが含まれます。開発用のSDKと実行専用のRuntimeは役割が異なります。",
+    "example": "dotnet build"
+  },
+  {
+    "id": "dotnet-runtime",
+    "term": ".NET Runtime",
+    "japanese": ".NETランタイム",
+    "category": "実行環境",
+    "definition": ".NETでビルドされたアプリを実行するための環境です。",
+    "details": "Runtimeは実行に必要な共通言語ランタイムや基本ライブラリを提供します。アプリを開発・ビルドするSDKとは別の役割です。",
+    "example": "dotnet MyApp.dll"
+  },
+  {
+    "id": "assembly",
+    "term": "Assembly",
+    "japanese": "アセンブリ",
+    "category": "実行環境",
+    "definition": ".NETのビルド成果物として型やメタデータなどをまとめた単位です。",
+    "details": "アセンブリは通常DLLまたはEXEファイルとして配布されます。Namespaceとは別の概念で、複数の名前空間を含められます。",
+    "example": "MyLibrary.dll"
+  },
+  {
+    "id": "namespace",
+    "term": "Namespace",
+    "japanese": "名前空間",
+    "category": "構成と名前",
+    "definition": "型名を論理的に整理し、同名型の衝突を避ける仕組みです。",
+    "details": "NamespaceはAssemblyやフォルダーと一対一に対応する必要はありません。usingディレクティブで名前を短く記述できます。",
+    "example": "namespace App.Models { public class User { } }"
+  },
+  {
+    "id": "identifier",
+    "term": "Identifier",
+    "japanese": "識別子",
+    "category": "構文",
+    "definition": "変数、型、メソッドなどに付ける名前です。",
+    "details": "識別子には予約語をそのまま使えません。必要な場合は@を先頭に付けて識別子として扱えます。",
+    "example": "int studentCount = 12;"
+  },
+  {
+    "id": "keyword",
+    "term": "Keyword",
+    "japanese": "キーワード",
+    "category": "構文",
+    "definition": "C#の構文や機能を表す、コンパイラーが特別に扱う語です。",
+    "details": "予約語は識別子として使えません。コンテキストキーワードは特定の構文位置でのみ特別な意味を持ちます。",
+    "example": "if (isReady) { Start(); }"
+  },
+  {
+    "id": "literal",
+    "term": "Literal",
+    "japanese": "リテラル",
+    "category": "構文",
+    "definition": "ソースコードに直接書く値です。",
+    "details": "整数、小数、文字列、文字、真偽値などをリテラルで表します。型に応じて接尾辞や引用符を使います。",
+    "example": "42, 3.14, \"hello\", true"
+  },
+  {
+    "id": "variable",
+    "term": "Variable",
+    "japanese": "変数",
+    "category": "型とデータ",
+    "definition": "値を格納し、名前を使って読み書きする記憶領域です。",
+    "details": "変数には宣言時に型が決まり、その型に合う値を代入します。varを使っても型はコンパイル時に決まります。",
+    "example": "int score = 95;"
+  },
+  {
+    "id": "constant",
+    "term": "Constant",
+    "japanese": "定数",
+    "category": "型とデータ",
+    "definition": "一度決めた後に変更しない値です。",
+    "details": "constはコンパイル時に確定する定数、readonlyは実行時に初期化できるフィールドに使います。",
+    "example": "const int MaxAttempts = 3;"
+  },
+  {
+    "id": "type",
+    "term": "Type",
+    "japanese": "型",
+    "category": "型とデータ",
+    "definition": "値の種類と、その値に利用できる操作を定めます。",
+    "details": "C#にはintなどの組み込み型と、class・structなどで定義するユーザー定義型があります。",
+    "example": "int count = 3;  // countの型はint"
+  },
+  {
+    "id": "value-type",
+    "term": "Value type",
+    "japanese": "値型",
+    "category": "型とデータ",
+    "definition": "変数が値そのものを保持する型です。",
+    "details": "値型を代入すると値がコピーされます。数値型、bool、char、enum、structなどが値型です。",
+    "example": "int first = 5; int second = first;"
+  },
+  {
+    "id": "reference-type",
+    "term": "Reference type",
+    "japanese": "参照型",
+    "category": "型とデータ",
+    "definition": "変数がオブジェクトへの参照を保持する型です。",
+    "details": "参照型の変数を代入すると参照がコピーされ、複数の変数が同じオブジェクトを指す場合があります。",
+    "example": "var first = new List<int>(); var second = first;"
+  },
+  {
+    "id": "nullable",
+    "term": "Nullable type",
+    "japanese": "null許容型",
+    "category": "型とデータ",
+    "definition": "nullになり得ることを表す型です。",
+    "details": "int?のようなNullable<T>は値型にnull状態を追加します。string?のようなnullable参照型注釈は、null可能性をコンパイラーに伝えます。",
+    "example": "int? age = null; string? name = null;"
+  },
+  {
+    "id": "expression",
+    "term": "Expression",
+    "japanese": "式",
+    "category": "構文",
+    "definition": "評価すると値を生成するコードです。",
+    "details": "リテラル、変数、演算の組み合わせなどが式です。式の型と評価結果を意識すると、代入や条件を理解しやすくなります。",
+    "example": "int total = price * quantity;"
+  },
+  {
+    "id": "statement",
+    "term": "Statement",
+    "japanese": "文",
+    "category": "構文",
+    "definition": "処理の実行や制御の流れを表すコード単位です。",
+    "details": "代入文、if文、return文などがあります。通常、文はセミコロンまたはブロックで終わります。",
+    "example": "if (score >= 60) { Console.WriteLine(\"Pass\"); }"
+  },
+  {
+    "id": "operator",
+    "term": "Operator",
+    "japanese": "演算子",
+    "category": "構文",
+    "definition": "値に対する計算、比較、論理判定などを表す記号やキーワードです。",
+    "details": "演算子には算術、比較、論理、代入などの種類があります。優先順位と左右の型によって結果が変わります。",
+    "example": "bool passed = score >= 60 && submitted;"
+  },
+  {
+    "id": "method",
+    "term": "Method",
+    "japanese": "メソッド",
+    "category": "クラスとメンバー",
+    "definition": "呼び出して実行できる名前付きの処理です。",
+    "details": "メソッドはパラメーターを受け取り、処理を行い、必要なら戻り値を返します。クラスや構造体などのメンバーとして定義します。",
+    "example": "int Add(int left, int right) => left + right;"
+  },
+  {
+    "id": "parameter",
+    "term": "Parameter",
+    "japanese": "仮引数",
+    "category": "メソッドと呼び出し",
+    "definition": "メソッド宣言で受け取る値に付ける名前と型です。",
+    "details": "メソッドが実行される間、引数から渡された値をパラメーター名で参照します。",
+    "example": "int Add(int left, int right) // leftとrightが仮引数"
+  },
+  {
+    "id": "argument",
+    "term": "Argument",
+    "japanese": "実引数",
+    "category": "メソッドと呼び出し",
+    "definition": "メソッドを呼び出すときに渡す具体的な値や式です。",
+    "details": "仮引数に対応する順番または名前で指定します。名前付き引数を使うと、順序を読み取りやすくできます。",
+    "example": "int sum = Add(2, 3); // 2と3が実引数"
+  },
+  {
+    "id": "return-value",
+    "term": "Return value",
+    "japanese": "戻り値",
+    "category": "メソッドと呼び出し",
+    "definition": "メソッドが呼び出し元へ返す結果です。",
+    "details": "戻り値の型はメソッド宣言に記述します。戻り値がないメソッドはvoidを使います。",
+    "example": "int Double(int value) => value * 2;"
+  },
+  {
+    "id": "field",
+    "term": "Field",
+    "japanese": "フィールド",
+    "category": "クラスとメンバー",
+    "definition": "オブジェクトや型が保持する変数メンバーです。",
+    "details": "インスタンスフィールドは各オブジェクトの状態を保持し、staticフィールドは型全体で共有します。公開状態にはプロパティを使う設計が一般的です。",
+    "example": "private int _count;"
+  },
+  {
+    "id": "property",
+    "term": "Property",
+    "japanese": "プロパティ",
+    "category": "クラスとメンバー",
+    "definition": "値の取得や設定をアクセサー経由で提供するメンバーです。",
+    "details": "プロパティはフィールドのような構文で使えますが、get/set/initで読み書きを制御できます。入力値の検証にも使います。",
+    "example": "public string Name { get; set; } = \"\";"
+  },
+  {
+    "id": "constructor",
+    "term": "Constructor",
+    "japanese": "コンストラクター",
+    "category": "クラスとメンバー",
+    "definition": "オブジェクトを生成するときに初期化する特別なメンバーです。",
+    "details": "コンストラクター名は型名と同じで、戻り値型を書きません。引数を受け取って、生成直後の状態を整えます。",
+    "example": "public User(string name) { Name = name; }"
+  },
+  {
+    "id": "array",
+    "term": "Array",
+    "japanese": "配列",
+    "category": "コレクション",
+    "definition": "同じ型の要素を連続した添字で扱う固定長のデータ構造です。",
+    "details": "配列の添字は0から始まり、要素数はLengthで取得します。生成後に長さは変わりません。",
+    "example": "int[] scores = { 80, 90, 100 };"
+  },
+  {
+    "id": "collection",
+    "term": "Collection",
+    "japanese": "コレクション",
+    "category": "コレクション",
+    "definition": "複数の要素をまとめて管理するデータ構造の総称です。",
+    "details": "List<T>、配列、Dictionary<TKey,TValue>、HashSet<T>など、用途に応じた種類があります。",
+    "example": "var names = new List<string> { \"Aki\", \"Mina\" };"
+  },
+  {
+    "id": "interface",
+    "term": "Interface",
+    "japanese": "インターフェイス",
+    "category": "型と設計",
+    "definition": "型が提供する操作の契約を定義する型です。",
+    "details": "クラスや構造体は複数のインターフェイスを実装できます。利用側を具体的な実装から切り離すのに役立ちます。",
+    "example": "interface IPrintable { void Print(); }"
+  },
+  {
+    "id": "inheritance",
+    "term": "Inheritance",
+    "japanese": "継承",
+    "category": "型と設計",
+    "definition": "派生型が基底型のメンバーや契約を引き継ぐ仕組みです。",
+    "details": "C#のクラスは直接の基底クラスを一つ持ちます。実装の再利用だけでなく、is-a関係が自然な場合に使います。",
+    "example": "class Dog : Animal { }"
+  },
+  {
+    "id": "encapsulation",
+    "term": "Encapsulation",
+    "japanese": "カプセル化",
+    "category": "型と設計",
+    "definition": "内部状態を隠し、決めた操作を通して利用させる設計です。",
+    "details": "アクセス修飾子とプロパティ・メソッドを使い、不正な状態変更を防ぎます。型の利用方法を明確にできます。",
+    "example": "public int Age { get; private set; }"
+  },
+  {
+    "id": "polymorphism",
+    "term": "Polymorphism",
+    "japanese": "ポリモーフィズム",
+    "category": "型と設計",
+    "definition": "共通の型を通じて異なる実装を同じ操作で扱う性質です。",
+    "details": "virtual/overrideやインターフェイスにより、実行時の具体型に対応した実装が呼び出されます。",
+    "example": "IShape shape = new Circle(); shape.Draw();"
+  },
+  {
+    "id": "exception",
+    "term": "Exception",
+    "japanese": "例外",
+    "category": "エラー処理",
+    "definition": "通常の処理を続けられない状況を表すオブジェクトです。",
+    "details": "throwで発生させ、try/catchで回復可能なエラーを処理します。例外を握りつぶさず、適切な情報を残します。",
+    "example": "throw new ArgumentException(\"Invalid input\");"
+  },
+  {
+    "id": "generic",
+    "term": "Generic",
+    "japanese": "ジェネリック",
+    "category": "型と設計",
+    "definition": "型をパラメーター化し、異なる型で再利用できる仕組みです。",
+    "details": "List<T>のTのように型パラメーターを使います。型安全性を保ち、不要なキャストを減らせます。",
+    "example": "List<int> numbers = new();"
+  },
+  {
+    "id": "delegate",
+    "term": "Delegate",
+    "japanese": "デリゲート",
+    "category": "メソッドと呼び出し",
+    "definition": "特定のシグネチャを持つメソッド参照を保持する型です。",
+    "details": "メソッドを値として渡すコールバックに使います。ActionやFuncはよく使われる汎用デリゲートです。",
+    "example": "Action<string> print = message => Console.WriteLine(message);"
+  },
+  {
+    "id": "lambda",
+    "term": "Lambda expression",
+    "japanese": "ラムダ式",
+    "category": "メソッドと呼び出し",
+    "definition": "名前のない関数を簡潔に表す式です。",
+    "details": "ラムダ式はデリゲートや式ツリーに変換できます。LINQの条件やコレクション処理でよく使われます。",
+    "example": "Func<int, int> square = value => value * value;"
+  },
+  {
+    "id": "linq",
+    "term": "LINQ",
+    "japanese": "統合言語クエリ",
+    "category": "コレクション",
+    "definition": "コレクションなどのデータを検索・変換・並べ替える機能群です。",
+    "details": "メソッド構文とクエリ構文があります。多くの操作は遅延実行され、列挙したときに処理されます。",
+    "example": "var adults = people.Where(person => person.Age >= 18);"
+  },
+  {
+    "id": "task",
+    "term": "Task",
+    "japanese": "タスク",
+    "category": "非同期処理",
+    "definition": "非同期処理の進行や完了を表すオブジェクトです。",
+    "details": "Task<T>は完了時にT型の結果を返します。Taskは結果なしの完了を表し、awaitで非同期に待てます。",
+    "example": "Task<string> operation = File.ReadAllTextAsync(path);"
+  },
+  {
+    "id": "async-await",
+    "term": "async / await",
+    "japanese": "非同期メソッドと待機",
+    "category": "非同期処理",
+    "definition": "非同期処理の開始と完了待ちを読みやすく書く構文です。",
+    "details": "asyncメソッド内でawaitを使うと、処理をブロックせずに完了後の続きへ進めます。asyncだけで別スレッドになるわけではありません。",
+    "example": "string text = await File.ReadAllTextAsync(path);"
+  },
+  {
+    "id": "scope",
+    "term": "Scope",
+    "japanese": "スコープ",
+    "category": "構文",
+    "definition": "名前を参照できるプログラム上の範囲です。",
+    "details": "ブロック、メソッド、型、名前空間などで有効範囲が決まります。ローカル変数は通常、宣言したブロックの外から使えません。",
+    "example": "if (true) { int local = 1; }"
+  },
+  {
+    "id": "compiler",
+    "term": "Compiler",
+    "japanese": "コンパイラー",
+    "category": "実行環境",
+    "definition": "ソースコードを解析し、実行可能な形式へ変換するツールです。",
+    "details": "C#コンパイラーは構文や型の誤りを検査し、.NETが実行できるアセンブリを生成します。",
+    "example": "dotnet build"
+  },
+  {
+    "id": "build",
+    "term": "Build",
+    "japanese": "ビルド",
+    "category": "実行環境",
+    "definition": "ソースや依存関係を処理して実行・配布用の成果物を作る工程です。",
+    "details": "ビルドにはコンパイルや必要なファイルの準備が含まれます。dotnet buildは通常、実行せずに成果物を生成します。",
+    "example": "dotnet build MyApp.csproj"
+  },
+  {
+    "id": "package",
+    "term": "Package",
+    "japanese": "パッケージ",
+    "category": "実行環境",
+    "definition": "再利用可能なライブラリやツールを配布する単位です。",
+    "details": "NuGetパッケージはプロジェクトに依存関係として追加できます。バージョン管理により利用する機能を固定できます。",
+    "example": "dotnet add package Newtonsoft.Json"
+  }
+]
